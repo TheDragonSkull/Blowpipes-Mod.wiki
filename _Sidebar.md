@@ -1,5 +1,4 @@
-
-## [Home](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki)
+## [Home](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki)       
 
 ### Items
 
