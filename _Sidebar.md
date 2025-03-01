@@ -6,7 +6,7 @@
 
 * [Blowpipe](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Blowpipe)
 * [Dart Pouch](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Dart-Pouch)
-* Darts
+* [Darts](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Darts)
 
 ### Dart types
 
