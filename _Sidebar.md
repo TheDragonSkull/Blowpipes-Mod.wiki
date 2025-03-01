@@ -17,7 +17,7 @@
 
 ### Enchantments/Curses
 
-* Enchantments
+* [Enchantments](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Enchantments)
 * Curses
 
 ### Other
