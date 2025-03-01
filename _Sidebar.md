@@ -5,7 +5,7 @@
 ### Items
 
 * [Blowpipe](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Blowpipe)
-* Dart Pouch
+* [Dart Pouch](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Dart-Pouch)
 
 ### Darts
 
