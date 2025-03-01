@@ -2,7 +2,7 @@
 This is the basic component for some of the other darts, it's simple and it does almost nothing.
 
 ### Effects:
-* 1.0 flat damage.
+* 1.0 flat damage
 
 ### Recipe:
 
