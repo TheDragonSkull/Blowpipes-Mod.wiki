@@ -1,4 +1,4 @@
-![blowpipes_mod_banner_v2](https://github.com/user-attachments/assets/39850a13-ffc4-49a8-b0e6-2cd64ea26f02)
+![blowpipes_mod_banner_wiki](https://github.com/user-attachments/assets/2dd500a4-54cc-4272-bcac-dbfbe063a510)
 
 <br>
 
