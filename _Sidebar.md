@@ -1,6 +1,6 @@
 ## [Home](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki)
 
-### [Crafting Recipes](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Recipes)
+### [Crafting Recipes](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Crafting-Recipes)
 
 ### Items
 
