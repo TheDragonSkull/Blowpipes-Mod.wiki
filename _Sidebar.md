@@ -22,5 +22,5 @@
 
 ### Other
 
-* Advancements
+* [Advancements](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Advancements)
 
