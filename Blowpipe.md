@@ -1,8 +1,8 @@
 ### Usage:
-To use the blowpipe simply aim and then use the attack key.
+To use the blowpipe, simply aim and then use the attack key.
 
 ###  Reloading:
-There's 2 ways to reload, by placing a dart in the left hand and pressing R or by putting darts in a **pouch**, equipping it and then selecting the slot with the dart you want to use and press R.
+There are 2 ways to reload, by placing a dart in the left hand and pressing R or by putting darts in a **pouch**, equipping it and then selecting the slot with the dart you want to use and press R.
 
 ### Loaded Blowpipe:
-Once loaded it keeps the dart inside and you can shoot it whenever you want, but you can't unload the blowpipe [WIP]. This way you can make strategies and plan your hunt by having multiple blowpies loaded with different darts.
+Once loaded it keeps the dart inside, and you can shoot it whenever you want, but you can't unload the blowpipe [WIP]. This way you can make strategies and plan your hunt by having multiple blowpipes loaded with different darts.
