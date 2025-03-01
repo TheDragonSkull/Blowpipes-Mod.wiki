@@ -7,6 +7,6 @@ There are 2 ways to reload, by placing a dart in the left hand and pressing R or
 ### Loaded Blowpipe:
 Once loaded it keeps the dart inside, and you can shoot it whenever you want, but you can't unload the blowpipe [WIP]. This way you can make strategies and plan your hunt by having multiple blowpipes loaded with different darts.
 
-### Crafting:
+### Crafting Recipe:
 
 ![blowpipe_recipe](https://github.com/user-attachments/assets/2dc26b6b-e69c-41d8-b898-b4052f63ede2)
