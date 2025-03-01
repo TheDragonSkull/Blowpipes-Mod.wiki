@@ -10,10 +10,10 @@
 
 ### Dart types
 
-* Normal
-* Poison
-* Lure
-* Black Powder
+* [Normal](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Normal-Dart)
+* [Poison](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Poison-Dart)
+* [Lure](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Lure-Dart)
+* [Black Powder](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Black-Powder-Dart)
 
 ### Enchantments/Curses
 
