@@ -23,4 +23,5 @@
 ### Other
 
 * [Advancements](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Advancements)
+* [Configs]
 
