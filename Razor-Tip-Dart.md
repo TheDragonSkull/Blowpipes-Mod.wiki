@@ -5,7 +5,7 @@ It's recommended to use at the start of the fight to make the most damage.
 ### Effects:
 
 * 1.0 flat damage
-* Applies ![**bleed**](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Mob-Effects#bleed) effect
+* Applies [**bleed**](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Mob-Effects#bleed) effect
 
 ### Crafting Recipe:
 
