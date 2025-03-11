@@ -16,6 +16,7 @@
 * [Poison](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Poison-Dart)
 * [Lure](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Lure-Dart)
 * [Black Powder](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Black-Powder-Dart)
+* [Iron Head](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Iron-Head-Dart)
 
 ### Enchantments/Curses
 
