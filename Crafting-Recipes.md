@@ -42,3 +42,9 @@
 
 ![razor_dart_recipe](https://github.com/user-attachments/assets/9c0226ad-cb7c-4fba-88a5-4e93f6896fa1)
 
+# Potions:
+
+## Bleed Potion:
+
+![bleed_potion_recipe](https://github.com/user-attachments/assets/f340c2dd-4aaf-4d61-a9bb-e533dbbdf403)
+
