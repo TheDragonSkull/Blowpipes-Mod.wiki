@@ -20,6 +20,8 @@
 * [Enchantments](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Enchantments)
 * Curses
 
+### [Effects]
+
 ### Other
 
 * [Advancements](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Advancements)
