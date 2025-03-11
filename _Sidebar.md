@@ -17,6 +17,7 @@
 * [Lure](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Lure-Dart)
 * [Black Powder](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Black-Powder-Dart)
 * [Iron Head](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Iron-Head-Dart)
+* [Razor Tip](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Razor-Tip-Dart)
 
 ### Enchantments/Curses
 
