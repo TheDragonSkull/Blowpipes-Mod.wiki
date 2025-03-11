@@ -1,25 +1,44 @@
-# Blowpipe:
+# Blowpipes:
 
-![blowpipe_recipe](https://github.com/user-attachments/assets/6b3c9a99-a7e4-4400-b596-62f9c4f18f2f)
+### Classic:
+
+![blowpipe_recipe](https://github.com/user-attachments/assets/2764faa8-060b-497a-9257-3ef481d07997)
+
+### Bamboo:
+
+![bamboo_blowpipe_recipe](https://github.com/user-attachments/assets/5a9ede36-fc5d-4f19-8b44-f4cbf05c2b1c)
+
+### Dark Bamboo:
+
+![dark_bamboo_blowpipe_recipe](https://github.com/user-attachments/assets/726791cb-2538-42f7-b3f9-ec6da12f77a8)
 
 # Dart Pouch:
 
-![dart_pouch_recipe](https://github.com/user-attachments/assets/0dea418c-0cfd-4b84-b852-36bde8291e55)
+![dart_pouch_recipe](https://github.com/user-attachments/assets/156a27ff-c323-4c17-ae96-b15c2df05aa5)
 
 # Darts:
 
 ### Normal:
 
-![normal_dart_recipe](https://github.com/user-attachments/assets/3d4ddb49-a610-4d48-97f5-4e2845603973)
+![normal_dart_recipe](https://github.com/user-attachments/assets/61c83d6a-2a05-45e0-b7fb-de98e576059b)
 
 ### Poison:
 
-![poison_dart_recipe](https://github.com/user-attachments/assets/9a971753-5cab-47a0-82db-22d11a3eecc5)
+![poison_dart_recipe](https://github.com/user-attachments/assets/b7bc2bab-3b49-43c5-a1b5-7f7e93b4330e)
 
 ### Lure:
 
-![lure_dart_recipe](https://github.com/user-attachments/assets/8d7219a5-abc1-4781-b555-31ec46eece35)
+![lure_dart_recipe](https://github.com/user-attachments/assets/b2a80238-21f7-4a80-8e11-99cfe5f9aea1)
 
 ### Black Powder:
 
-![powder_dart_recipe](https://github.com/user-attachments/assets/4c5ad70d-fe0a-4dd2-9049-00f487fcb6a6)
+![powder_dart_recipe](https://github.com/user-attachments/assets/fdc937ae-8a76-428c-bb1c-0e60c5c59e61)
+
+### Iron Head:
+
+![iron_head_dart_recipe](https://github.com/user-attachments/assets/45da7378-295b-4cdd-9bb3-c146c85f3f73)
+
+### Razor:
+
+![razor_dart_recipe](https://github.com/user-attachments/assets/9c0226ad-cb7c-4fba-88a5-4e93f6896fa1)
+
