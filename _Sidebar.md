@@ -2,7 +2,7 @@
 
 ### [Crafting Recipes](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Crafting-Recipes)
 
-### [Mob Effects](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Mob-Effects)
+### [Mob Effects/Potions](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Mob-Effects)
 
 ### Items
 
