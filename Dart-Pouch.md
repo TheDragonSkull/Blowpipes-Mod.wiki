@@ -10,4 +10,4 @@ When the pouch is equipped, an indicator showing the currently selected slot wil
 
 ### Crafting Recipe:
 
-![dart_pouch_recipe](https://github.com/user-attachments/assets/3fd3a720-ec2f-43f1-902b-1b1d0dbd3b38)
+![dart_pouch_recipe](https://github.com/user-attachments/assets/7581a3a1-c135-4711-9aa5-f1957b3045c0)
