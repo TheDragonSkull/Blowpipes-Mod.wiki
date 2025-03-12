@@ -32,7 +32,7 @@
 
 ### Black Powder:
 
-![powder_dart_recipe](https://github.com/user-attachments/assets/fdc937ae-8a76-428c-bb1c-0e60c5c59e61)
+![powder_dart_recipe](https://github.com/user-attachments/assets/d4c52209-0f83-425a-960e-60204859c57b)
 
 ### Iron Head:
 
