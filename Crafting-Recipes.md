@@ -14,7 +14,7 @@
 
 # Dart Pouch:
 
-![dart_pouch_recipe](https://github.com/user-attachments/assets/156a27ff-c323-4c17-ae96-b15c2df05aa5)
+![dart_pouch_recipe](https://github.com/user-attachments/assets/b95c157c-d044-414b-a2f4-b9f3143df880)
 
 # Darts:
 
