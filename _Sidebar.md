@@ -26,7 +26,7 @@
 
 ### NPC
 
-* [Hunter]()
+* [Hunter](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Hunter-NPC)
 
 ### Other
 
