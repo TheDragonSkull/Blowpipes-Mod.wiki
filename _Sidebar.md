@@ -24,6 +24,10 @@
 * [Enchantments](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Enchantments)
 * Curses
 
+### NPC
+
+* [Hunter]()
+
 ### Other
 
 * [Advancements](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Advancements)
