@@ -9,4 +9,7 @@ This mod introduces a blowpipe with a unique reloading system and various types 
 Here you can find all the information about the items, crafting, enchantments and more.
 
 ## Download
-[![CurseForge](https://cf.way2muchnoise.eu/title/1209549.svg)](https://www.curseforge.com/minecraft/mc-mods/thedragons-blowpipes)  
+
+[![CurseForge Version](https://img.shields.io/curseforge/v/1209549?logo=curseforge&label=Version:%20&color=ff4d00)](https://www.curseforge.com/minecraft/mc-mods/thedragons-blowpipes)  
+
+[![Modrinth Versions](https://img.shields.io/modrinth/game-versions/9nM4QfnH?label=Avaliable%20for)](https://modrinth.com/mod/thedragons-blowpipes) 
