@@ -12,4 +12,4 @@ Here you can find all the information about the items, crafting, enchantments an
 
 [![CurseForge Version](https://img.shields.io/curseforge/v/1209549?logo=curseforge&label=Version:%20&color=ff4d00)](https://www.curseforge.com/minecraft/mc-mods/thedragons-blowpipes)  
 
-[![Modrinth Versions](https://img.shields.io/modrinth/game-versions/9nM4QfnH?label=Avaliable%20for)](https://modrinth.com/mod/thedragons-blowpipes) 
+[![Modrinth Versions](https://img.shields.io/modrinth/v/9nM4QfnH?logo=modrinth&label=Version%3A%20&color=82ff80)](https://modrinth.com/mod/thedragons-blowpipes) 
