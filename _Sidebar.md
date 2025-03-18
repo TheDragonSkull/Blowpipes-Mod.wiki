@@ -22,7 +22,7 @@
 ### Enchantments/Curses
 
 * [Enchantments](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Enchantments)
-* Curses
+* [Curses](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Curses)
 
 ### NPC
 
