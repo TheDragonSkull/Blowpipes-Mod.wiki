@@ -42,6 +42,20 @@
 
 ![razor_dart_recipe](https://github.com/user-attachments/assets/9c0226ad-cb7c-4fba-88a5-4e93f6896fa1)
 
+# Stands:
+
+### Blowpipe Ground Stand
+
+![blowpipe_ground_stand_recipe](https://github.com/user-attachments/assets/9a59fdf8-f39b-4834-b899-e5333a2a431b)
+
+### Blowpipe Wall Stand
+
+![blowpipe_wall_stand_recipe](https://github.com/user-attachments/assets/f6937f81-0b87-400f-8521-4250b168c41b)
+
+### Dart Stand
+
+![dart_stand_recipe](https://github.com/user-attachments/assets/b0585aac-cdb0-4a0e-bcf0-ac0af158c05d)
+
 # Potions:
 
 ## Bleed Potion:
