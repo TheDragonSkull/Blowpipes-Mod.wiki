@@ -2,6 +2,8 @@
 
 High-end binoculars that give a lot of advantages. Sold by the [Hunter](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Hunter-NPC) at Master lvl.
 
+![goggles](https://github.com/user-attachments/assets/0f8c2247-16e6-44b5-ab35-1c5581526eac)
+
 ## Features:
 
 * Equip on the head or the new slot
