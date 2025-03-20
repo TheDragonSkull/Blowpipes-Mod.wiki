@@ -1,6 +1,6 @@
 ## Overview:
 
-High-end binoculars that give a lot of advantages.
+High-end binoculars that give a lot of advantages. Sold by the Hunter at Master lvl.
 
 ## Features:
 
