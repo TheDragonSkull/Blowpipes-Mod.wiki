@@ -9,5 +9,3 @@ High-end binoculars that give a lot of advantages.
 * Display of the targeted entity's name, health, and distance in blocks
 * Zoom in by pressing left Ctrl + Scroll up and zoom out by doing the opposite
 * Toggle night vision by pressing N
-
-## Scope legend:
