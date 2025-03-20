@@ -9,3 +9,7 @@ You can unload the blowpipe by pressing R again once it's loaded, it will return
 
 ### Loaded Blowpipe:
 Once loaded it keeps the dart inside, and you can shoot it whenever you want, but you can't unload the blowpipe [WIP]. This way you can make strategies and plan your hunt by having multiple blowpipes loaded with different darts.
+
+***
+
+### [Crafting Recipes](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Crafting-Recipes#blowpipes)
