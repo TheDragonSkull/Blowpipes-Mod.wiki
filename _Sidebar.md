@@ -10,7 +10,10 @@
 * [Dart Pouch](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Dart-Pouch)
 * [Darts](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Darts)
 * [Rangefinder Binoculars](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Rangefinder-Binoculars)
-* [Stands] ()
+
+### Blocks
+
+* [Stands]()
 
 ### Dart types
 
