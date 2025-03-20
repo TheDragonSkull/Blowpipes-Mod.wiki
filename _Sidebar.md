@@ -13,7 +13,7 @@
 
 ### Blocks
 
-* [Stands]()
+* [Stands](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Stands)
 
 ### Dart types
 
