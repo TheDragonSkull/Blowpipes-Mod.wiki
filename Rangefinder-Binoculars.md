@@ -1,6 +1,6 @@
 ## Overview:
 
-High-end binoculars that give a lot of advantages. Sold by the Hunter at Master lvl.
+High-end binoculars that give a lot of advantages. Sold by the [Hunter](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Hunter-NPC) at Master lvl.
 
 ## Features:
 
