@@ -42,6 +42,10 @@
 
 ![razor_dart_recipe](https://github.com/user-attachments/assets/9c0226ad-cb7c-4fba-88a5-4e93f6896fa1)
 
+### Annihilation:
+
+![annihilation_dart_recipe](https://github.com/user-attachments/assets/5bf13e6d-a3f2-4407-b18e-439fe885a8bd)
+
 # Stands:
 
 ### Blowpipe Ground Stand
@@ -58,7 +62,11 @@
 
 # Potions:
 
-## Bleed Potion:
+## Bleed:
 
 ![bleed_potion_recipe](https://github.com/user-attachments/assets/f340c2dd-4aaf-4d61-a9bb-e533dbbdf403)
+
+## Charming Aura:
+
+![charming_aura_potion_recipe](https://github.com/user-attachments/assets/e9ad7029-2f80-4698-9e79-3944b32f9593)
 
