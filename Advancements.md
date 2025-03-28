@@ -1,5 +1,5 @@
 ## Advancements
 
-For now there is only one secret advancement plus the base one.
+There are a bunch of new advancements to complete + a secret one.
 
-![image](https://github.com/user-attachments/assets/de99496d-f281-413b-a23e-af0646f4c7b0)
+![adv](https://github.com/user-attachments/assets/8bd1ea8f-bc17-44d6-a836-51b0f4d321fc)
