@@ -23,6 +23,8 @@
 * [Black Powder](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Black-Powder-Dart)
 * [Iron Head](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Iron-Head-Dart)
 * [Razor Tip](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Razor-Tip-Dart)
+* [Annihilation](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Annihilation-Dart)
+* [Oblivion](https://github.com/TheDragonSkull/Blowpipes-Mod/wiki/Oblivion-Dart)
 
 ### Enchantments/Curses
 
